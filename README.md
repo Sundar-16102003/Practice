@@ -19,6 +19,10 @@ My Core Java practice programs, written while learning Java fundamentals and pre
 | CSS practice files | **19** |
 | String utility project | **1 folder** |
 
+## Featured web page
+
+- [`sep.html`](sep.html) + [`sep.css`](sep.css) — **Login & Create Account page**: responsive two-panel Sign In / Create Account interface built with HTML and CSS Flexbox.
+
 ## Small console projects
 
 - [`BankProject.java`](BankProject.java)
